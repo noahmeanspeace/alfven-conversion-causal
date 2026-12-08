@@ -1,0 +1,66 @@
+{
+  "ports": [
+    "left fast",
+    "right inertial shear"
+  ],
+  "reference_planes": [
+    -0.018,
+    0.018
+  ],
+  "phase": "Ey negative real for fast, positive real for shear; unit absolute normal flux",
+  "encoding": "entries are [real, imaginary]; outgoing = S @ incoming",
+  "S": [
+    [
+      [
+        -0.7206613236593539,
+        0.0941512415412568
+      ],
+      [
+        0.00031851681681409046,
+        -0.0020749552619630804
+      ]
+    ],
+    [
+      [
+        0.0003185168167778585,
+        -0.002074955261915371
+      ],
+      [
+        0.004685278926810912,
+        0.0002814184567776108
+      ]
+    ]
+  ],
+  "electron_work": [
+    [
+      [
+        0.4717783934055272,
+        -1.1688630199522962e-18
+      ],
+      [
+        0.00042399395549310424,
+        -0.0014751626324927898
+      ]
+    ],
+    [
+      [
+        0.00042399395549310424,
+        0.0014751626324927887
+      ],
+      [
+        0.9999735620722512,
+        3.540136967644464e-18
+      ]
+    ]
+  ],
+  "matrix_balance_norm": 4.877699491294711e-13,
+  "right_incidence": {
+    "incident": 1.0,
+    "reflected_shear": 2.20310349698335e-05,
+    "transmitted_shear": 0.0,
+    "converted_left": 4.406892301741655e-06,
+    "converted_right": 0.0,
+    "particle_loss": 0.9999735620722516,
+    "residual": 4.768407890765047e-13
+  }
+}

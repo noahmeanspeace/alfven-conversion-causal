@@ -1,0 +1,13 @@
+{
+  "decimal_scale": 10000000000000000,
+  "real_numerators": [
+    2752215409929236,
+    2752215409929237
+  ],
+  "imag_numerators": [
+    7601734505331404,
+    7601734505331405
+  ],
+  "series_last_index": 50,
+  "quantity": "d0^2 Q at a=k_parallel=t=1"
+}

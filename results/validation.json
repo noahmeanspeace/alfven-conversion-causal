@@ -1,0 +1,19 @@
+{
+  "scan_points": 70,
+  "center": {
+    "incident": 0.9999999999999999,
+    "reflected_fast": 0.5282171997021017,
+    "transmitted_fast": 0.0,
+    "converted_left": 0.0,
+    "converted_right": 4.406892301122066e-06,
+    "particle_loss": 0.4717783934059055,
+    "residual": -3.0836444508963723e-13
+  },
+  "max_scan_abs_balance": 6.00908212078366e-12,
+  "max_scan_independent_power_diff": 4.80970263616598e-11,
+  "center_refinement_power_diff": 3.785305402459471e-13,
+  "center_external_quadrature_diff": 1.4299672557172016e-13,
+  "airy_55dps_max_relative_error": 4.7920204686864164e-55,
+  "comparison": "Adaptive Lobatto with numerical lead eigenvectors versus fixed Gauss RK with Maxwell polarizations",
+  "interpretation": "Numerical discrepancies are empirical. Only response_certificate.json encloses a physical coefficient rigorously."
+}
